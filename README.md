@@ -13,4 +13,3 @@ I build engineering tools that make it easier to inspect a decision, test its as
 | [Catalyst](https://github.com/luiscontrerasus-glitch/Catalyst) | Constraint solver for community project plans. Explore feasibility certificates, bounded repair suggestions, and fixture checks against an independent oracle. [Live workspace](https://catalyst-luiscontrerasus-glitch.vercel.app/) |
 | [CircuitLens](https://github.com/luiscontrerasus-glitch/CircuitLens) | Breadboard debugging with editable component observations, deterministic circuit checks, and a documented real-photo evaluation that shows where recognition falls short. [Evaluation](https://github.com/luiscontrerasus-glitch/CircuitLens/blob/main/production-launch/REAL_PHOTO_EVALUATION.md) |
 
-I directed these projects and used OpenAI Codex extensively during development. The individual repositories describe my role, AI assistance, the evidence behind each project, and its limitations.
