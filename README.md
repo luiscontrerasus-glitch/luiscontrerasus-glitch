@@ -2,6 +2,8 @@
 
 I build engineering tools that make it easier to inspect a decision, test its assumptions, and see where it can fail. My recent projects span scientific computing, constraint solving, electronics, and applied AI evaluation.
 
+**ImpactHack 2026:** ModelScope placed 2nd overall and won Best Data & Analytics. [Devpost award record](https://devpost.com/software/modelscope-y1mr73)
+
 ## Selected projects
 
 | Project | What to look at |
